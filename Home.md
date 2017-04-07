@@ -6,5 +6,5 @@ _"What is the social and environmental screen(s) used for a majority of your com
 It would be beneficial to have policies and frameworks that give preference to other impact driven suppliers.
 
 Related links:
-[National Geographic](http://environment.nationalgeographic.com/environment/national-geographic-sustainability/procurement-policy/)
-[California Recycling](http://www.calrecycle.ca.gov/BuyRecycled/Policies/)
+* [National Geographic](http://environment.nationalgeographic.com/environment/national-geographic-sustainability/procurement-policy/)
+* [California Recycling](http://www.calrecycle.ca.gov/BuyRecycled/Policies/)
