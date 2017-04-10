@@ -8,3 +8,4 @@ It would be beneficial to have policies and frameworks that give preference to o
 Related links:
 * [National Geographic](http://environment.nationalgeographic.com/environment/national-geographic-sustainability/procurement-policy/)
 * [California Recycling](http://www.calrecycle.ca.gov/BuyRecycled/Policies/)
+* [IISD: Green Procurement](https://www.iisd.org/business/tools/bt_green_pro.aspx)
